@@ -1,0 +1,221 @@
+/* General Page Styling */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f3f7;
+    color: #252535;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Navigation Bar */
+
+.navbar {
+    background-color: #241338;
+    padding: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    border-bottom: 4px solid #ffc62f;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #ffc62f;
+}
+
+/* Main Header */
+
+.hero {
+    background-color: #4f2683;
+    background-image:
+        linear-gradient(rgba(25, 10, 45, 0.65),
+        rgba(25, 10, 45, 0.8)),
+        url('../assets/img/stadium.png');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 150px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 95px);
+    font-weight: 900;
+    margin: 0;
+    letter-spacing: 3px;
+}
+
+.hero p {
+    font-size: 23px;
+    margin-bottom: 40px;
+}
+
+/* Game Buttons */
+
+.game-button {
+    display: inline-block;
+    background-color: #ffc62f;
+    color: #241338;
+    padding: 18px 32px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.game-button:hover {
+    background-color: #ffda70;
+    transform: translateY(-3px);
+}
+
+/* Content Sections */
+
+.content {
+    position: relative;
+    background-color: white;
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    scroll-margin-top: 25px;
+}
+
+.content h2 {
+    color: #4f2683;
+    font-size: 32px;
+    border-left: 6px solid #ffc62f;
+    padding-left: 15px;
+    margin-top: 0;
+}
+
+.content p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Favorite Players */
+
+ol > li {
+    color: #4f2683;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+ul li {
+    color: #34343e;
+    font-size: 17px;
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+/* Images */
+
+.content img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+/* YouTube Video */
+
+#highlights iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: none;
+    border-radius: 10px;
+}
+
+/* Game Section */
+
+.game-section {
+    position: relative;
+    background-color: #4f2683;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+    border-top: 5px solid #ffc62f;
+}
+
+.game-section h2 {
+    font-size: 38px;
+    margin-top: 0;
+}
+
+.game-section p {
+    font-size: 19px;
+    margin-bottom: 35px;
+}
+
+/* Footer */
+
+.footer {
+    background-color: #241338;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+.footer a {
+    color: #ffc62f;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer p {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* Mobile Formatting */
+
+@media (max-width: 650px) {
+    .navbar {
+        gap: 15px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 100px 15px;
+    }
+
+    .content {
+        padding: 22px;
+    }
+
+    .content h2 {
+        font-size: 26px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+}
